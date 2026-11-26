@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIKEZAT | Contact</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="menu-principal">
+        <a href="index.html" class="lien-logo">
+    <img src="images/logo-nav.svg" alt="Likezat Accueil" class="logo-nav">
+</a>
+        <a href="studio.html">Studio</a>
+        <a href="labo.html">Labo</a>
+        <!-- On change le lien ici pour pointer vers la page -->
+        <a href="contact.html" class="bouton-contact">Contact</a>
+    </nav>
+
+    <main class="page-interne">
+        <header class="entete-page">
+            <h2>CONTACT</h2>
+            <p>Un projet ? Une expérimentation ? Discutons-en.</p>
+        </header>
+
+        <!-- Le formulaire brut (l'attribut "netlify" activera la réception des mails plus tard) -->
+        <form class="formulaire-brut" name="contact" method="POST" data-netlify="true">
+            <div class="champ">
+                <label for="nom">Nom / Entité</label>
+                <input type="text" id="nom" name="nom" required>
+            </div>
+            
+            <div class="champ">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="champ">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="bouton-envoi">ENVOYER</button>
+        </form>
+    </main>
+
+    <footer class="footer-brut">
+    <div class="footer-contenu">
+        <!-- Zone Impact (Gauche) -->
+        <div class="footer-marque">
+            <img src="images/logo.svg" alt="Likezat" class="footer-logo">
+            <p class="footer-manifeste">STUDIO LIKEZAT.<br>RAW CRAFT.</p>
+        </div>
+        
+        <!-- Zone Fonctionnelle (Droite) -->
+        <div class="footer-liens-compacts">
+            <div class="footer-bloc">
+                <span class="footer-label">CONTACT</span>
+                <a href="mailto:studiolikezat@ik.me">studiolikezat@ik.me</a>
+                <a href="tel:+33651391515">+33 6 51 39 15 15</a>
+            </div>
+            
+            <div class="footer-bloc">
+                <span class="footer-label">RÉSEAUX</span>
+                <a href="https://www.instagram.com/studiolikezat/" target="_blank">INSTAGRAM ↗</a>
+                <a href="https://www.tiktok.com/@studiolikezat" target="_blank">TIKTOK ↗</a>
+                <a href="https://www.youtube.com/@studiolikezat" target="_blank">YOUTUBE ↗</a>
+                <a href="https://www.linkedin.com/in/jules-vincendeau-8a2824338/" target="_blank">LINKEDIN ↗</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Le Copyright -->
+    <div class="footer-bas">
+        © 2026. <a href="mentions.html" class="lien-mentions">MENTIONS LÉGALES</a>
+    </div>
+</footer>
+
+</body>
+</html>
